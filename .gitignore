@@ -1,0 +1,24 @@
+# CMake build directory
+build/
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# RedisLite Persistence file 
+appendonly.aof
+
+# Compiled C++ binaries
+*.out
+*.o
+redis-lite
+mini-redis
+benchmark
+
+# Python Virtual Environment & Caches
+venv/
+__pycache__/
+*.pyc
